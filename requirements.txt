@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+jinja2
+python-multipart
+matplotlib
+numpy
+sentence-transformers
+pymupdf
+python-dotenv
