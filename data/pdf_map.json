@@ -1,0 +1,49 @@
+{
+  "CIKMIS SORULAR-2018-2025-AYT-SOZ.pdf": [
+    {"subject": "TÜRK DİLİ VE EDEBİYATI", "start": 9, "end": 74},
+    {"subject": "TARİH-1", "start": 75, "end": 96},
+    {"subject": "COĞRAFYA-1", "start": 97, "end": 112},
+    {"subject": "TARİH-2", "start": 113, "end": 138},
+    {"subject": "COĞRAFYA-2", "start": 139, "end": 162},
+    {"subject": "FELSEFE", "start": 163, "end": 186},
+    {"subject": "PSİKOLOJİ", "start": 187, "end": 198},
+    {"subject": "SOSYOLOJİ", "start": 199, "end": 218},
+    {"subject": "MANTIK", "start": 219, "end": 228}
+  ],
+  "CIKMIS SORULAR-2018-2025-AYT-SAY.pdf": [
+    {"subject": "MATEMATİK", "start": 9, "end": 100},
+    {"subject": "FİZİK", "start": 101, "end": 146},
+    {"subject": "KİMYA", "start": 147, "end": 180},
+    {"subject": "BİYOLOJİ", "start": 181, "end": 214}
+  ],
+  "CIKMIS SORULAR-2018-2025-TYT.pdf": [
+    {"subject": "TÜRKÇE", "start": 9, "end": 132},
+    {"subject": "TARİH", "start": 133, "end": 146},
+    {"subject": "COĞRAFYA", "start": 147, "end": 162},
+    {"subject": "FELSEFE", "start": 163, "end": 200},
+    {"subject": "MATEMATİK", "start": 201, "end": 306},
+    {"subject": "FİZİK", "start": 307, "end": 334},
+    {"subject": "KİMYA", "start": 335, "end": 354},
+    {"subject": "BİYOLOJİ", "start": 355, "end": 372}
+  ],
+  "CIKMIS SORULAR-2018-2025-YDT.pdf": [
+    {"subject": "VOCABULARY", "start": 11, "end": 17},
+    {"subject": "GRAMMAR", "start": 18, "end": 31},
+    {"subject": "CLOZE TEST", "start": 32, "end": 39},
+    {"subject": "SENTENCE COMPLETION", "start": 40, "end": 55},
+    {"subject": "PARAGRAPH COMPREHENSION", "start": 56, "end": 95},
+    {"subject": "DIALOGUE COMPLETION", "start": 96, "end": 115},
+    {"subject": "RESTATEMENT", "start": 116, "end": 133},
+    {"subject": "SITUATION", "start": 134, "end": 145},
+    {"subject": "PARAGRAPH COMPLETION_2", "start": 146, "end": 164},
+    {"subject": "TRANSLATION_ENG-TUR", "start": 165, "end": 188},
+    {"subject": "TRANSLATION_TUR-ENG", "start": 189, "end": 212},
+    {"subject": "IRRELEVANT SENTENCE", "start": 213, "end": 222}
+  ],
+  "CIKMIS SORULAR-2018-2025-AYT-EA.pdf": [
+    {"subject": "TÜRK DİLİ VE EDEBİYATI", "start": 9, "end": 74},
+    {"subject": "TARİH-1", "start": 75, "end": 96},
+    {"subject": "COĞRAFYA-1", "start": 97, "end": 112},
+    {"subject": "MATEMATİK", "start": 113, "end": 204}
+  ]
+}

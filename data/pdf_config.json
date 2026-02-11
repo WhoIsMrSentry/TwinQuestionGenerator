@@ -1,0 +1,84 @@
+{
+  "CIKMIS SORULAR-2018-2025-AYT-SAY.pdf": {
+    "exam": "AYT-SAY",
+    "ignore_first": 0,
+    "ignore_last": 0,
+    "skip_last_pages": [],
+    "answer_key_start": 215,
+    "subjects": [
+      {"name": "MATEMATİK", "start": 9, "questions": 310, "index": true},
+      {"name": "FİZİK", "start": 101, "questions": 112, "index": true},
+      {"name": "KİMYA", "start": 147, "questions": 100, "index": true},
+      {"name": "BİYOLOJİ", "start": 181, "questions": 103, "index": true}
+    ]
+  },
+  "CIKMIS SORULAR-2018-2025-AYT-EA.pdf": {
+    "exam": "AYT-EA",
+    "ignore_first": 0,
+    "ignore_last": 0,
+    "skip_last_pages": [],
+    "answer_key_start": 205,
+    "subjects": [
+      {"name": "TÜRK DİLİ VE EDEBİYATI", "start": 9, "questions": 192, "index": true},
+      {"name": "TARİH-1", "start": 75, "questions": 79, "index": true},
+      {"name": "COĞRAFYA-1", "start": 97, "questions": 48, "index": true},
+      {"name": "MATEMATİK", "start": 113, "questions": 310, "index": false}
+    ]
+  },
+  "CIKMIS SORULAR-2018-2025-AYT-SOZ.pdf": {
+    "exam": "AYT-SOZ",
+    "ignore_first": 0,
+    "ignore_last": 0,
+    "skip_last_pages": [],
+    "answer_key_start": 229,
+    "subjects": [
+      {"name": "TÜRK DİLİ VE EDEBİYATI", "start": 9, "questions": 192, "index": false},
+      {"name": "TARİH-1", "start": 75, "questions": 79, "index": false},
+      {"name": "COĞRAFYA-1", "start": 97, "questions": 48, "index": false},
+      {"name": "TARİH-2", "start": 113, "questions": 88, "index": true},
+      {"name": "COĞRAFYA-2", "start": 139, "questions": 88, "index": true},
+      {"name": "FELSEFE", "start": 163, "questions": 40, "index": true},
+      {"name": "PSİKOLOJİ", "start": 187, "questions": 32, "index": true},
+      {"name": "SOSYOLOJİ", "start": 199, "questions": 40, "index": true},
+      {"name": "MANTIK", "start": 219, "questions": 32, "index": true}
+    ]
+  },
+  "CIKMIS SORULAR-2018-2025-TYT.pdf": {
+    "exam": "TYT",
+    "ignore_first": 0,
+    "ignore_last": 0,
+    "skip_last_pages": [],
+    "answer_key_start": 373,
+    "subjects": [
+      {"name": "TÜRKÇE", "start": 9, "questions": 320, "index": true},
+      {"name": "TARİH", "start": 133, "questions": 40, "index": true},
+      {"name": "COĞRAFYA", "start": 147, "questions": 40, "index": true},
+      {"name": "FELSEFE", "start": 163, "questions": 80, "index": true},
+      {"name": "MATEMATİK", "start": 201, "questions": 319, "index": true},
+      {"name": "FİZİK", "start": 307, "questions": 56, "index": true},
+      {"name": "KİMYA", "start": 335, "questions": 54, "index": true},
+      {"name": "BİYOLOJİ", "start": 355, "questions": 47, "index": true}
+    ]
+  },
+  "CIKMIS SORULAR-2018-2025-YDT.pdf": {
+    "exam": "YDT",
+    "ignore_first": 0,
+    "ignore_last": 0,
+    "skip_last_pages": [],
+    "answer_key_start": 223,
+    "subjects": [
+      {"name": "VOCABULARY", "start": 11, "questions": 40, "index": true},
+      {"name": "GRAMMAR", "start": 18, "questions": 80, "index": true},
+      {"name": "CLOZE TEST", "start": 32, "questions": 40, "index": true},
+      {"name": "SENTENCE COMPLETION", "start": 40, "questions": 64, "index": true},
+      {"name": "PARAGRAPH COMPREHENSION", "start": 56, "questions": 120, "index": true},
+      {"name": "DIALOGUE COMPLETION", "start": 96, "questions": 40, "index": true},
+      {"name": "RESTATEMENT", "start": 116, "questions": 40, "index": true},
+      {"name": "SITUATION", "start": 134, "questions": 40, "index": true},
+      {"name": "PARAGRAPH COMPLETION", "start": 146, "questions": 40, "index": true},
+      {"name": "TRANSLATION (ENG.-TUR.)", "start": 165, "questions": 48, "index": true},
+      {"name": "TRANSLATION (TUR.-ENG.)", "start": 189, "questions": 48, "index": true},
+      {"name": "IRRELEVANT SENTENCE", "start": 213, "questions": 40, "index": true}
+    ]
+  }
+}
