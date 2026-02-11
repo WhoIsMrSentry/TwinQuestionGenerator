@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TwinQuestion</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <div class="page">
+    <header class="hero">
+      <div>
+        <h1>TwinQuestion</h1>
+        <p>Grafikli ikiz soru üretimi için hızlı ve sade arayüz.</p>
+      </div>
+      <div class="badge">FastAPI + Matplotlib</div>
+    </header>
+
+    <section class="card">
+      <form method="post" action="/generate" class="form">
+        <label for="topic">Konu</label>
+        <div class="row">
+          <input id="topic" name="topic" type="text" placeholder="Örn: Parabol" value="{{ topic }}" required />
+          <select name="mode" aria-label="Mod seçimi">
+            <option value="generate" {% if mode == "generate" %}selected{% endif %}>Soru Üret</option>
+            <option value="answer" {% if mode == "answer" %}selected{% endif %}>Cevapla</option>
+          </select>
+          <select name="exam" aria-label="Sınav seçimi">
+            <option value="">Sınav seç (opsiyonel)</option>
+            {% for exam_item in exams %}
+            <option value="{{ exam_item }}" {% if exam == exam_item %}selected{% endif %}>{{ exam_item }}</option>
+            {% endfor %}
+          </select>
+          <select name="subject" aria-label="Ders seçimi">
+            <option value="">Ders seç (opsiyonel)</option>
+            {% for exam_item, subjects in subjects_by_exam.items() %}
+            <optgroup label="{{ exam_item }}">
+              {% for subject_item in subjects %}
+              <option value="{{ subject_item }}" {% if subject == subject_item %}selected{% endif %}>{{ subject_item }}</option>
+              {% endfor %}
+            </optgroup>
+            {% endfor %}
+          </select>
+          <button type="submit">Çalıştır</button>
+        </div>
+      </form>
+      <form method="post" action="/index" class="form indexer">
+        <button type="submit">PDF Index Oluştur</button>
+      </form>
+      {% if message %}
+      <div class="message">{{ message }}</div>
+      {% endif %}
+    </section>
+
+    {% if result %}
+    <section class="card">
+      <h2>Üretilen Soru</h2>
+      {% if result.mode == "error" %}
+      <p class="question">{{ result.error }}</p>
+      {% if result.raw %}
+      <pre class="raw">{{ result.raw }}</pre>
+      {% endif %}
+      {% else %}
+      {% if result.mode == "answer" %}
+      <p class="question">{{ result.answer }}</p>
+      {% else %}
+      <p class="question">{{ result.question }}</p>
+      {% endif %}
+
+      <div class="grid">
+        {% if result.mode != "answer" %}
+        <div class="panel">
+          <h3>Seçenekler</h3>
+          <ul class="options">
+            <li><strong>A)</strong> {{ result.options.A }}</li>
+            <li><strong>B)</strong> {{ result.options.B }}</li>
+            <li><strong>C)</strong> {{ result.options.C }}</li>
+            <li><strong>D)</strong> {{ result.options.D }}</li>
+            <li><strong>E)</strong> {{ result.options.E }}</li>
+          </ul>
+          <div class="answer">Doğru cevap: <strong>{{ result.correct_option }}</strong></div>
+        </div>
+        {% endif %}
+        <div class="panel">
+          <h3>{{ result.mode == "answer" and "Kaynak" or "Çözüm" }}</h3>
+          {% if result.mode == "answer" %}
+          <ul>
+            {% for src in result.sources %}
+            <li>{{ src.exam }} | {{ src.source }} | {{ src.subject }} | Sayfa {{ src.page }}</li>
+            {% endfor %}
+          </ul>
+          {% else %}
+          <ol>
+            {% for step in result.solution_steps %}
+            <li>{{ step }}</li>
+            {% endfor %}
+          </ol>
+          {% endif %}
+        </div>
+      </div>
+
+      {% if plot_png %}
+      <div class="plot">
+        <h3>Grafik</h3>
+        <img src="data:image/png;base64,{{ plot_png }}" alt="Grafik" />
+      </div>
+      {% endif %}
+      {% endif %}
+    </section>
+    {% endif %}
+  </div>
+</body>
+</html>
